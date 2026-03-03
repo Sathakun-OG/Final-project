@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="en" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexus Games - Game Development Studio</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&amp;family=Exo+2:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="landing.css">
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full">
+  <div id="app-wrapper" class="w-full h-full overflow-auto bg-slate-950 text-white"><!-- Animated Background -->
+   <div class="fixed inset-0 grid-bg hex-pattern pointer-events-none"></div><!-- Floating Orbs -->
+   <div class="fixed top-20 left-10 w-32 h-32 bg-blue-500/20 rounded-full blur-3xl animate-float pointer-events-none"></div>
+   <div class="fixed top-40 right-20 w-48 h-48 bg-blue-600/15 rounded-full blur-3xl animate-float-delayed pointer-events-none"></div>
+   <div class="fixed bottom-40 left-1/4 w-40 h-40 bg-blue-400/10 rounded-full blur-3xl animate-float pointer-events-none"></div><!-- Navigation -->
+   <nav class="relative z-50 glass-card border-b border-blue-500/20">
+    <div class="max-w-7xl mx-auto px-6 py-4">
+     <div class="flex items-center justify-between">
+      <div class="flex items-center gap-3">
+      <div class="w-14 h-14 relative">
+       <img src="logo.png" alt="GAME DEVELOPMENT DEPARTMENT" class="w-full h-full object-contain" />
+      </div><span id="nav-studio-name" class="font-orbitron text-xl font-bold text-gradient">GAME DEVELOPMENT DEPARTMENT</span>
+      </div>
+      <div class="hidden md:flex items-center gap-8 font-exo"><a href="#games" class="text-gray-300 hover:text-blue-400 transition-colors">Games</a> <a href="#team" class="text-gray-300 hover:text-blue-400 transition-colors">Team</a> <a href="#careers" class="text-gray-300 hover:text-blue-400 transition-colors">Careers</a> <a href="#contact" class="text-gray-300 hover:text-blue-400 transition-colors">Contact</a>
+      </div><button class="md:hidden text-blue-400">
+       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+       </svg></button>
+     </div>
+    </div>
+   </nav><!-- Hero Section -->
+   <section class="relative z-10 h-screen flex items-center justify-center px-6 py-20">
+    <div class="max-w-7xl mx-auto flex items-center justify-between w-full gap-12">
+     <div class="flex-1 text-left">
+      <div class="animate-slide-up" style="animation-delay: 0.1s; opacity: 0;">
+       <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card mb-8"><span class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span> <span class="font-exo text-sm text-gray-300">Now Hiring Sensei</span>
+       </div>
+      </div>
+      <h1 id="hero-tagline" class="animate-slide-up font-orbitron text-5xl md:text-7xl lg:text-8xl font-black mb-6 leading-tight" style="animation-delay: 0.2s; opacity: 0;"><span class="text-white">Begin Your Story with This Epic Anime Fantasy RPG</h1>
+      <p id="hero-description" class="animate-slide-up font-exo text-lg md:text-xl text-gray-400 max-w-2xl mb-10 leading-relaxed" style="animation-delay: 0.3s; opacity: 0;">following the stories of the girls in Kivotos. This title blends anime visuals, action, relationships, and RPG strategy. Embark on a journey filled with emotion, adventure, and unforgettable moments.</p>
+    <div class="animate-slide-up flex flex-col sm:flex-row gap-4 justify-start" style="animation-delay: 0.4s; opacity: 0;">
+     <a id="cta-button" href="https://bluearchive.jp/" target="_blank" rel="noopener" class="btn-glow font-orbitron px-8 py-4 bg-blue-600 hover:bg-blue-500 rounded-lg font-semibold text-lg transition-all animate-pulse-glow inline-flex items-center justify-center">DOWNLOAD NOW</a>
+     <button class="font-orbitron px-8 py-4 border-2 border-blue-400 hover:bg-blue-400/10 rounded-lg font-semibold text-lg transition-all inline-flex items-center justify-center">LEARN MORE</button>
+    </div><!-- Stats -->
+    <div class="animate-slide-up grid grid-cols-3 gap-8 mt-20 max-w-3xl mx-auto" style="animation-delay: 0.5s; opacity: 0;">
+     <div class="text-center">
+      <div class="font-orbitron text-3xl md:text-4xl font-bold text-gradient">
+       3.520
+      </div>
+      <div class="font-exo text-gray-400 mt-1">
+       Active Players
+      </div>
+     </div>
+     <div class="text-center">
+      <div class="font-orbitron text-3xl md:text-4xl font-bold text-gradient">
+       4.2★
+      </div>
+      <div class="font-exo text-gray-400 mt-1">
+       Average Rating
+      </div>
+     </div>
+     <div class="text-center">
+      <div class="font-orbitron text-3xl md:text-4xl font-bold text-gradient">
+       9/10
+      </div>
+      <div class="font-exo text-gray-400 mt-1">
+       Steam
+      </div>
+     </div>
+    </div>
+     </div>
+     <!-- Hero Image -->
+     <div class="flex-1 flex items-center justify-center">
+      <div class="w-full max-w-2xl aspect-video bg-gradient-to-br from-blue-500/30 to-purple-500/20 rounded-2xl overflow-hidden border border-blue-500/50">
+       <iframe class="w-full h-full" src="https://www.youtube.com/embed/HjH_57mblJ8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+     </div>
+    </div><!-- Scroll Indicator -->
+    <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+     <svg class="w-6 h-10 text-blue-400" viewbox="0 0 24 40"><rect x="1" y="1" width="22" height="38" rx="11" fill="none" stroke="currentColor" stroke-width="2" /> <circle cx="12" cy="12" r="4" fill="currentColor" class="animate-pulse" />
+     </svg>
+    </div>
+   </section><!-- Founders Section -->
+   <section id="team" class="relative z-10 py-24 px-6">
+    <div class="max-w-7xl mx-auto">
+     <div class="text-center mb-16">
+      <h2 id="founders-title" class="font-orbitron text-4xl md:text-5xl font-bold mb-4"><span class="text-white">MEET THE</span> <span class="text-gradient"> FOUNDERS</span></h2>
+      <p class="font-exo text-gray-400 text-lg max-w-2xl mx-auto">The visionaries behind Nexus Games, united by a passion for creating unforgettable gaming experiences.</p>
+     </div>
+     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"><!-- Founder 1 -->
+      <div class="founder-card glass-card rounded-2xl overflow-hidden group">
+       <div class="relative h-64 bg-gradient-to-br from-blue-600/20 to-slate-900 flex items-center justify-center">
+        <div class="w-32 h-32 rounded-full bg-gradient-to-br from-blue-500 to-blue-700 flex items-center justify-center border-4 border-blue-400/30 group-hover:scale-110 transition-transform duration-500">
+         <img src="https://static.wikia.nocookie.net/blue-archive/images/7/7b/Alice_Icon.png/revision/latest?cb=20210324062814" alt="Hanaoka Yuzu" class="w-32 h-32 rounded-full object-cover" />
+        </div>
+        <div class="absolute top-4 right-4 w-3 h-3 bg-green-400 rounded-full animate-pulse"></div>
+       </div>
+       <div class="p-6 text-center">
+        <h3 id="founder1-name" class="font-orbitron text-xl font-bold text-white mb-1">Hanaoka Yuzu</h3>
+        <p id="founder1-role" class="font-exo text-blue-400 mb-4">manager</p>
+        <p class="font-exo text-gray-400 text-sm">manager of game development.</p>
+        <div class="flex justify-center gap-4 mt-4"><a href="#" class="text-gray-500 hover:text-blue-400 transition-colors">
+          <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+           <path d="M22.46 6c-.85.38-1.78.64-2.75.76 1-.6 1.76-1.55 2.12-2.68-.93.55-1.96.95-3.06 1.17-.88-.94-2.13-1.53-3.51-1.53-2.66 0-4.81 2.16-4.81 4.81 0 .38.04.75.13 1.1-4-.2-7.58-2.11-9.96-5.02-.42.72-.66 1.56-.66 2.46 0 1.68.85 3.16 2.14 4.02-.79-.02-1.53-.24-2.18-.6v.06c0 2.35 1.67 4.31 3.88 4.76-.4.1-.83.16-1.27.16-.31 0-.62-.03-.92-.08.63 1.96 2.45 3.39 4.61 3.43-1.69 1.32-3.83 2.1-6.15 2.1-.4 0-.8-.02-1.19-.07 2.19 1.4 4.78 2.22 7.57 2.22 9.07 0 14.02-7.52 14.02-14.02 0-.21 0-.43-.01-.64.96-.69 1.79-1.56 2.45-2.55z" />
+          </svg></a> <a href="#" class="text-gray-500 hover:text-blue-400 transition-colors">
+          <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+           <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+          </svg></a>
+        </div>
+       </div>
+      </div><!-- Founder 2 -->
+      <div class="founder-card glass-card rounded-2xl overflow-hidden group">
+       <div class="relative h-64 bg-gradient-to-br from-purple-600/20 to-slate-900 flex items-center justify-center">
+        <div class="w-32 h-32 rounded-full bg-gradient-to-br from-purple-500 to-purple-700 flex items-center justify-center border-4 border-purple-400/30 group-hover:scale-110 transition-transform duration-500">
+         <img src="Momoi_Icon.png" alt="Saiba Momoi" class="w-32 h-32 rounded-full object-cover" />
+        </div>
+        <div class="absolute top-4 right-4 w-3 h-3 bg-green-400 rounded-full animate-pulse"></div>
+       </div>
+       <div class="p-6 text-center">
+        <h3 id="founder2-name" class="font-orbitron text-xl font-bold text-white mb-1">Saiba Momoi</h3>
+        <p id="founder2-role" class="font-exo text-purple-400 mb-4">Writer</p>
+        <p class="font-exo text-gray-400 text-sm">Creative writer and storyteller who brings characters to life through compelling narratives.</p>
+        <div class="flex justify-center gap-4 mt-4"><a href="#" class="text-gray-500 hover:text-purple-400 transition-colors">
+          <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+           <path d="M22.46 6c-.85.38-1.78.64-2.75.76 1-.6 1.76-1.55 2.12-2.68-.93.55-1.96.95-3.06 1.17-.88-.94-2.13-1.53-3.51-1.53-2.66 0-4.81 2.16-4.81 4.81 0 .38.04.75.13 1.1-4-.2-7.58-2.11-9.96-5.02-.42.72-.66 1.56-.66 2.46 0 1.68.85 3.16 2.14 4.02-.79-.02-1.53-.24-2.18-.6v.06c0 2.35 1.67 4.31 3.88 4.76-.4.1-.83.16-1.27.16-.31 0-.62-.03-.92-.08.63 1.96 2.45 3.39 4.61 3.43-1.69 1.32-3.83 2.1-6.15 2.1-.4 0-.8-.02-1.19-.07 2.19 1.4 4.78 2.22 7.57 2.22 9.07 0 14.02-7.52 14.02-14.02 0-.21 0-.43-.01-.64.96-.69 1.79-1.56 2.45-2.55z" />
+          </svg></a> <a href="#" class="text-gray-500 hover:text-purple-400 transition-colors">
+          <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+           <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+          </svg></a>
+        </div>
+       </div>
+      </div><!-- Founder 3 -->
+      <div class="founder-card glass-card rounded-2xl overflow-hidden group">
+       <div class="relative h-64 bg-gradient-to-br from-cyan-600/20 to-slate-900 flex items-center justify-center">
+        <div class="w-32 h-32 rounded-full bg-gradient-to-br from-cyan-500 to-cyan-700 flex items-center justify-center border-4 border-cyan-400/30 group-hover:scale-110 transition-transform duration-500">
+         <img src="Midori_Icon.png" alt="Saiba Midori" class="w-32 h-32 rounded-full object-cover" />
+        </div>
+        <div class="absolute top-4 right-4 w-3 h-3 bg-green-400 rounded-full animate-pulse"></div>
+       </div>
+       <div class="p-6 text-center">
+        <h3 id="founder3-name" class="font-orbitron text-xl font-bold text-white mb-1">Saiba Midori</h3>
+        <p id="founder3-role" class="font-exo text-cyan-400 mb-4">Illustrator</p>
+        <p class="font-exo text-gray-400 text-sm">Award-winning artist whose vision shapes our iconic visual style.</p>
+        <div class="flex justify-center gap-4 mt-4"><a href="#" class="text-gray-500 hover:text-cyan-400 transition-colors">
+          <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+           <path d="M22.46 6c-.85.38-1.78.64-2.75.76 1-.6 1.76-1.55 2.12-2.68-.93.55-1.96.95-3.06 1.17-.88-.94-2.13-1.53-3.51-1.53-2.66 0-4.81 2.16-4.81 4.81 0 .38.04.75.13 1.1-4-.2-7.58-2.11-9.96-5.02-.42.72-.66 1.56-.66 2.46 0 1.68.85 3.16 2.14 4.02-.79-.02-1.53-.24-2.18-.6v.06c0 2.35 1.67 4.31 3.88 4.76-.4.1-.83.16-1.27.16-.31 0-.62-.03-.92-.08.63 1.96 2.45 3.39 4.61 3.43-1.69 1.32-3.83 2.1-6.15 2.1-.4 0-.8-.02-1.19-.07 2.19 1.4 4.78 2.22 7.57 2.22 9.07 0 14.02-7.52 14.02-14.02 0-.21 0-.43-.01-.64.96-.69 1.79-1.56 2.45-2.55z" />
+          </svg></a> <a href="#" class="text-gray-500 hover:text-cyan-400 transition-colors">
+          <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+           <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+          </svg></a>
+        </div>
+       </div>
+      </div><!-- Founder 4 -->
+      <div class="founder-card glass-card rounded-2xl overflow-hidden group">
+       <div class="relative h-64 bg-gradient-to-br from-emerald-600/20 to-slate-900 flex items-center justify-center">
+        <div class="w-32 h-32 rounded-full bg-gradient-to-br from-emerald-500 to-emerald-700 flex items-center justify-center border-4 border-emerald-400/30 group-hover:scale-110 transition-transform duration-500">
+         <img src="Alice_Icon.png" alt="Tendou Alice" class="w-32 h-32 rounded-full object-cover" />
+        </div>
+        <div class="absolute top-4 right-4 w-3 h-3 bg-green-400 rounded-full animate-pulse"></div>
+       </div>
+       <div class="p-6 text-center">
+        <h3 id="founder4-name" class="font-orbitron text-xl font-bold text-white mb-1">Tendou Alice</h3>
+        <p id="founder4-role" class="font-exo text-emerald-400 mb-4">Head of Game Design</p>
+        <p class="font-exo text-gray-400 text-sm">Master game designer rpg mechanics that keep players engaged.</p>
+        <div class="flex justify-center gap-4 mt-4"><a href="#" class="text-gray-500 hover:text-emerald-400 transition-colors">
+          <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+           <path d="M22.46 6c-.85.38-1.78.64-2.75.76 1-.6 1.76-1.55 2.12-2.68-.93.55-1.96.95-3.06 1.17-.88-.94-2.13-1.53-3.51-1.53-2.66 0-4.81 2.16-4.81 4.81 0 .38.04.75.13 1.1-4-.2-7.58-2.11-9.96-5.02-.42.72-.66 1.56-.66 2.46 0 1.68.85 3.16 2.14 4.02-.79-.02-1.53-.24-2.18-.6v.06c0 2.35 1.67 4.31 3.88 4.76-.4.1-.83.16-1.27.16-.31 0-.62-.03-.92-.08.63 1.96 2.45 3.39 4.61 3.43-1.69 1.32-3.83 2.1-6.15 2.1-.4 0-.8-.02-1.19-.07 2.19 1.4 4.78 2.22 7.57 2.22 9.07 0 14.02-7.52 14.02-14.02 0-.21 0-.43-.01-.64.96-.69 1.79-1.56 2.45-2.55z" />
+          </svg></a> <a href="#" class="text-gray-500 hover:text-emerald-400 transition-colors">
+          <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+           <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+          </svg></a>
+        </div>
+       </div>
+      </div><!-- Founder 5 -->
+      <div class="founder-card glass-card rounded-2xl overflow-hidden group">
+       <div class="relative h-64 bg-gradient-to-br from-red-600/20 to-slate-900 flex items-center justify-center">
+        <div class="w-32 h-32 rounded-full bg-gradient-to-br from-red-500 to-red-700 flex items-center justify-center border-4 border-red-400/30 group-hover:scale-110 transition-transform duration-500">
+         <img src="Kei_Icon.png" alt="Tendou kei" class="w-32 h-32 rounded-full object-cover" />
+        </div>
+        <div class="absolute top-4 right-4 w-3 h-3 bg-green-400 rounded-full animate-pulse"></div>
+       </div>
+       <div class="p-6 text-center">
+        <h3 id="founder5-name" class="font-orbitron text-xl font-bold text-white mb-1">Tendou kei</h3>
+        <p id="founder5-role" class="font-exo text-red-400 mb-4">QA tester</p>
+        <p class="font-exo text-gray-400 text-sm">Meticulous QA tester ensuring quality.</p>
+        <div class="flex justify-center gap-4 mt-4"><a href="#" class="text-gray-500 hover:text-red-400 transition-colors">
+          <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+           <path d="M22.46 6c-.85.38-1.78.64-2.75.76 1-.6 1.76-1.55 2.12-2.68-.93.55-1.96.95-3.06 1.17-.88-.94-2.13-1.53-3.51-1.53-2.66 0-4.81 2.16-4.81 4.81 0 .38.04.75.13 1.1-4-.2-7.58-2.11-9.96-5.02-.42.72-.66 1.56-.66 2.46 0 1.68.85 3.16 2.14 4.02-.79-.02-1.53-.24-2.18-.6v.06c0 2.35 1.67 4.31 3.88 4.76-.4.1-.83.16-1.27.16-.31 0-.62-.03-.92-.08.63 1.96 2.45 3.39 4.61 3.43-1.69 1.32-3.83 2.1-6.15 2.1-.4 0-.8-.02-1.19-.07 2.19 1.4 4.78 2.22 7.57 2.22 9.07 0 14.02-7.52 14.02-14.02 0-.21 0-.43-.01-.64.96-.69 1.79-1.56 2.45-2.55z" />
+          </svg></a> <a href="#" class="text-gray-500 hover:text-red-400 transition-colors">
+          <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+           <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+          </svg></a>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Features Section -->
+   <section class="relative z-10 py-24 px-6">
+    <div class="max-w-7xl mx-auto">
+     <div class="text-center mb-16">
+      <h2 class="font-orbitron text-4xl md:text-5xl font-bold mb-4"><span class="text-white">OUR</span> <span class="text-gradient">FEATURES</span></h2>
+      <p class="font-exo text-gray-400 text-lg max-w-2xl mx-auto">Experience cutting-edge game development with our innovative features and technology.</p>
+     </div>
+     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="glass-card rounded-xl p-8 group hover:border-blue-400/50 transition-all duration-300">
+       <div class="w-16 h-16 bg-blue-500/20 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+        <svg class="w-8 h-8 text-blue-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+       </div>
+       <h3 class="font-orbitron text-xl font-bold text-white mb-3">Real-time Multiplayer</h3>
+       <p class="font-exo text-gray-400">Play with millions of players worldwide with seamless cross-platform connectivity.</p>
+      </div>
+      <div class="glass-card rounded-xl p-8 group hover:border-purple-400/50 transition-all duration-300">
+       <div class="w-16 h-16 bg-purple-500/20 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+        <svg class="w-8 h-8 text-purple-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11z"/></svg>
+       </div>
+       <h3 class="font-orbitron text-xl font-bold text-white mb-3">Advanced Graphics</h3>
+       <p class="font-exo text-gray-400">Stunning visuals powered by next-gen engine technology for immersive gameplay.</p>
+      </div>
+      <div class="glass-card rounded-xl p-8 group hover:border-cyan-400/50 transition-all duration-300">
+       <div class="w-16 h-16 bg-cyan-500/20 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+        <svg class="w-8 h-8 text-cyan-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11z"/></svg>
+       </div>
+       <h3 class="font-orbitron text-xl font-bold text-white mb-3">Dynamic Storytelling</h3>
+       <p class="font-exo text-gray-400">Branching narratives that adapt to your choices throughout the journey.</p>
+      </div>
+      <div class="glass-card rounded-xl p-8 group hover:border-emerald-400/50 transition-all duration-300">
+       <div class="w-16 h-16 bg-emerald-500/20 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+        <svg class="w-8 h-8 text-emerald-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11z"/></svg>
+       </div>
+       <h3 class="font-orbitron text-xl font-bold text-white mb-3">Seasonal Events</h3>
+       <p class="font-exo text-gray-400">Regular updates with new content, challenges, and limited-time events.</p>
+      </div>
+      <div class="glass-card rounded-xl p-8 group hover:border-pink-400/50 transition-all duration-300">
+       <div class="w-16 h-16 bg-pink-500/20 rounded-lg flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+        <svg class="w-8 h-8 text-pink-400" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11z"/></svg>
+       </div>
+       <h3 class="font-orbitron text-xl font-bold text-white mb-3">Cross-Platform Play</h3>
+       <p class="font-exo text-gray-400">Play on PC, mobile, or console - your progress syncs everywhere.</p>
+      </div>
+     </div>
+    </div>
+   </section><!-- About Section -->
+   <section class="relative z-10 py-24 px-6">
+    <div class="max-w-7xl mx-auto">
+     <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div>
+       <div class="w-full h-96 bg-gradient-to-br from-blue-500/20 to-purple-500/10 rounded-2xl border border-blue-500/30 flex items-center justify-center">
+        <img src="https://assets.repress.co.kr/photos/bf8bfc7947885cc19986f74c5802aedf/original.jpg" alt="About" class="w-full h-full object-cover rounded-2xl" />
+       </div>
+      </div>
+      <div>
+       <h2 class="font-orbitron text-4xl md:text-5xl font-bold mb-6"><span class="text-white">ABOUT</span> <span class="text-gradient">NEXON GAMES</span></h2>
+       <p class="font-exo text-gray-400 text-lg mb-6">We are a passionate team of game developers, artists, and designers dedicated to creating unforgettable gaming experiences. Since our founding, we've been pushing the boundaries of what's possible in game development.</p>
+       <ul class="space-y-4 mb-8">
+        <li class="flex items-start gap-3">
+         <span class="text-blue-400 font-bold text-xl mt-1">✓</span>
+         <span class="font-exo text-gray-300">Award-winning game development team with 15+ years of experience</span>
+        </li>
+        <li class="flex items-start gap-3">
+         <span class="text-blue-400 font-bold text-xl mt-1">✓</span>
+         <span class="font-exo text-gray-300">Published 12+ games across multiple platforms</span>
+        </li>
+        <li class="flex items-start gap-3">
+         <span class="text-blue-400 font-bold text-xl mt-1">✓</span>
+         <span class="font-exo text-gray-300">Millions of active players worldwide</span>
+        </li>
+        <li class="flex items-start gap-3">
+         <span class="text-blue-400 font-bold text-xl mt-1">✓</span>
+         <span class="font-exo text-gray-300">Committed to innovation and player satisfaction</span>
+        </li>
+       </ul>
+       <button class="font-orbitron px-8 py-3 bg-blue-600 hover:bg-blue-500 rounded-lg font-semibold transition-all">READ OUR STORY</button>
+      </div>
+     </div>
+    </div>
+   </section><!-- Pricing Section -->
+   <section class="relative z-10 py-24 px-6">
+    <div class="max-w-7xl mx-auto">
+     <div class="text-center mb-16">
+      <h2 class="font-orbitron text-4xl md:text-5xl font-bold mb-4"><span class="text-white">SIMPLE</span> <span class="text-gradient">PRICING</span></h2>
+      <p class="font-exo text-gray-400 text-lg max-w-2xl mx-auto">Choose the perfect plan for your gaming journey.</p>
+     </div>
+    <div class="grid grid-cols-1 gap-8 max-w-3xl mx-auto">
+     <div class="glass-card rounded-2xl p-8 border-2 border-purple-500 hover:border-purple-400 transition-all transform md:scale-105 relative">
+      <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-gradient-to-r from-purple-600 to-blue-600 px-4 py-1 rounded-full">
+       <span class="font-orbitron text-sm font-bold text-white">BATTLE PASS</span>
+      </div>
+      <h3 class="font-orbitron text-2xl font-bold text-white mb-2">Battle Pass</h3>
+      <p class="font-exo text-gray-400 mb-6">Seasonal progression with exclusive rewards and challenges.</p>
+      <div class="mb-6">
+       <span class="font-orbitron text-4xl font-bold text-white">$9.99</span>
+       <span class="font-exo text-gray-400">/season</span>
+      </div>
+      <ul class="space-y-3 mb-8">
+       <li class="font-exo text-gray-300 flex items-center gap-2"><span class="text-purple-400">✓</span> Exclusive cosmetics &amp; items</li>
+       <li class="font-exo text-gray-300 flex items-center gap-2"><span class="text-purple-400">✓</span> Get more upgrade material</li>
+       <li class="font-exo text-gray-300 flex items-center gap-2"><span class="text-purple-400">✓</span> Battle challenges &amp; seasonal rewards</li>
+      </ul>
+      <button class="w-full font-orbitron px-6 py-3 bg-purple-600 hover:bg-purple-500 rounded-lg font-semibold transition-all text-white">GET BATTLE PASS</button>
+     </div>
+    </div>
+    </div>
+   </section><!-- Testimonials Section -->
+   <section class="relative z-10 py-24 px-6">
+    <div class="max-w-7xl mx-auto">
+     <div class="text-center mb-16">
+      <h2 class="font-orbitron text-4xl md:text-5xl font-bold mb-4"><span class="text-white">WHAT PLAYERS</span> <span class="text-gradient">SAY</span></h2>
+      <p class="font-exo text-gray-400 text-lg max-w-2xl mx-auto">charming anime art style, engaging story, and high-quality, animated visuals. Players often describe it as a "lovable" experience.</p>
+     </div>
+     <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="glass-card rounded-xl p-8 border border-blue-500/30 hover:border-blue-400/50 transition-all">
+       <div class="flex items-center gap-4 mb-6">
+        <img src="testimonial1.png" alt="Player" class="w-16 h-16 rounded-full border-2 border-blue-400" />
+        <div>
+         <h4 class="font-orbitron font-bold text-white">Alex Chen</h4>
+         <p class="font-exo text-gray-400 text-sm">Professional Gamer</p>
+        </div>
+       </div>
+       <p class="font-exo text-gray-300 text-sm mb-4">"This game changed my life! The gameplay mechanics are perfectly balanced, and the community is incredibly welcoming. Highly recommended!"</p>
+       <div class="flex gap-1">
+        <span class="text-yellow-400">★</span><span class="text-yellow-400">★</span><span class="text-yellow-400">★</span><span class="text-yellow-400">★</span><span class="text-yellow-400">★</span>
+       </div>
+      </div>
+      <div class="glass-card rounded-xl p-8 border border-purple-500/30 hover:border-purple-400/50 transition-all">
+       <div class="flex items-center gap-4 mb-6">
+        <img src="testimonial2.png" alt="Player" class="w-16 h-16 rounded-full border-2 border-purple-400" />
+        <div>
+         <h4 class="font-orbitron font-bold text-white">Maya Rodriguez</h4>
+         <p class="font-exo text-gray-400 text-sm">Content Creator</p>
+        </div>
+       </div>
+       <p class="font-exo text-gray-300 text-sm mb-4">"The visual design is absolutely stunning. Every update brings something fresh and exciting. My viewers can't get enough of it!"</p>
+       <div class="flex gap-1">
+        <span class="text-yellow-400">★</span><span class="text-yellow-400">★</span><span class="text-yellow-400">★</span><span class="text-yellow-400">★</span><span class="text-yellow-400">★</span>
+       </div>
+      </div>
+      <div class="glass-card rounded-xl p-8 border border-cyan-500/30 hover:border-cyan-400/50 transition-all">
+       <div class="flex items-center gap-4 mb-6">
+        <img src="testimonial3.png" alt="Player" class="w-16 h-16 rounded-full border-2 border-cyan-400" />
+        <div>
+         <h4 class="font-orbitron font-bold text-white">James Nakamura</h4>
+         <p class="font-exo text-gray-400 text-sm">Casual Player</p>
+        </div>
+       </div>
+       <p class="font-exo text-gray-300 text-sm mb-4">"Finally, a game that respects my time! I can play for 10 minutes or 10 hours. The progression system is so fair."</p>
+       <div class="flex gap-1">
+        <span class="text-yellow-400">★</span><span class="text-yellow-400">★</span><span class="text-yellow-400">★</span><span class="text-yellow-400">★</span><span class="text-yellow-400">★</span>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- CTA Section -->
+   <section class="relative z-10 py-24 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+     <div class="glass-card rounded-2xl p-12 border border-blue-500/30">
+      <h2 class="font-orbitron text-4xl md:text-5xl font-bold mb-6"><span class="text-white">READY TO</span> <span class="text-gradient">PLAY?</span></h2>
+      <p class="font-exo text-gray-400 text-lg mb-8">Join millions of players and begin your epic adventure today. No hidden fees, no commitment.</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+       <a href="https://bluearchive.jp/" target="_blank" rel="noopener" class="btn-glow font-orbitron px-8 py-4 bg-blue-600 hover:bg-blue-500 rounded-lg font-semibold text-lg transition-all inline-flex items-center justify-center">DOWNLOAD NOW</a>
+       <button class="font-orbitron px-8 py-4 border-2 border-blue-400 hover:bg-blue-400/10 rounded-lg font-semibold text-lg transition-all">WATCH TRAILER</button>
+      </div>
+     </div>
+    </div>
+    <div class="flex justify-center mt-10">
+     <div class="w-full max-w-4xl aspect-[4/3] rounded-2xl overflow-hidden border border-blue-500/30">
+      <iframe class="w-full h-full" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3165.0732704484926!2d127.05884648883716!3d37.50618999999846!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357ca156e0eed313%3A0x3227daeee6e2e24d!2sNexon%20Games%20Co.%2C%20Ltd.!5e0!3m2!1sth!2sth!4v1772548624608!5m2!1sth!2sth" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+     </div>
+    </div>
+     </section><!-- Footer -->
+   <footer class="relative z-10 border-t border-blue-500/20 py-12 px-6">
+    <div class="max-w-7xl mx-auto">
+     <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+      <div class="w-14 h-14 md:w-20 md:h-20">
+       <img src="logo.png" alt="GAME DEVELOPMENT DEPARTMENT" class="w-full h-full object-contain" />
+      </div><span class="font-orbitron text-lg font-bold text-gradient">GAME DEVELOPMENT DEPARTMENT</span>
+      </div>
+      <div class="flex items-center gap-6"><a href="#" class="text-gray-400 hover:text-blue-400 transition-colors">
+        <svg class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M22.46 6c-.85.38-1.78.64-2.75.76 1-.6 1.76-1.55 2.12-2.68-.93.55-1.96.95-3.06 1.17-.88-.94-2.13-1.53-3.51-1.53-2.66 0-4.81 2.16-4.81 4.81 0 .38.04.75.13 1.1-4-.2-7.58-2.11-9.96-5.02-.42.72-.66 1.56-.66 2.46 0 1.68.85 3.16 2.14 4.02-.79-.02-1.53-.24-2.18-.6v.06c0 2.35 1.67 4.31 3.88 4.76-.4.1-.83.16-1.27.16-.31 0-.62-.03-.92-.08.63 1.96 2.45 3.39 4.61 3.43-1.69 1.32-3.83 2.1-6.15 2.1-.4 0-.8-.02-1.19-.07 2.19 1.4 4.78 2.22 7.57 2.22 9.07 0 14.02-7.52 14.02-14.02 0-.21 0-.43-.01-.64.96-.69 1.79-1.56 2.45-2.55z" />
+        </svg></a> <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors">
+        <svg class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+        </svg></a> <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors">
+        <svg class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z" />
+        </svg></a> <a href="#" class="text-gray-400 hover:text-blue-400 transition-colors">
+        <svg class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+        </svg></a>
+      </div>
+      <p class="font-exo text-gray-500 text-sm">© 1994 NEXON Games. All rights reserved.</p>
+     </div>
+    </div>
+   </footer>
+  </div>
+  <script>
+    const defaultConfig = {
+      studio_name: "GAME DEVELOPMENT DEPARTMENT",
+      hero_tagline: "CRAFTING DIGITAL WORLDS",
+      hero_description: "We build immersive gaming experiences that push the boundaries of creativity and technology. Join millions of players in our ever-expanding universe.",
+      founders_title: "MEET THE FOUNDERS",
+      founder1_name: "Hanaoka Yuzu",
+      founder1_role: "manager",
+      founder2_name: "MAYA RODRIGUEZ",
+      founder2_role: "CTO & Lead Engineer",
+      founder3_name: "JAMES NAKAMURA",
+      founder3_role: "Art Director",
+      founder4_name: "SARAH OKONKWO",
+      founder4_role: "Head of Game Design",
+      founder5_name: "Tendou kei",
+      founder5_role: "QA tester",
+      cta_text: "EXPLORE OUR GAMES",
+      background_color: "#020617",
+      surface_color: "#0f172a",
+      text_color: "#ffffff",
+      primary_action_color: "#2563eb",
+      secondary_action_color: "#3b82f6",
+      font_family: "Orbitron",
+      font_size: 16
+    };
+    
+    async function onConfigChange(config) {
+      const c = { ...defaultConfig, ...config };
+      
+      // Update text content
+      document.getElementById('nav-studio-name').textContent = c.studio_name;
+      
+      const heroTagline = document.getElementById('hero-tagline');
+      const words = c.hero_tagline.split(' ');
+      if (words.length > 1) {
+        const mid = Math.ceil(words.length / 2);
+        heroTagline.innerHTML = `<span class="text-white">${words.slice(0, mid).join(' ')}</span><br><span class="text-gradient">${words.slice(mid).join(' ')}</span>`;
+      } else {
+        heroTagline.innerHTML = `<span class="text-gradient">${c.hero_tagline}</span>`;
+      }
+      
+      document.getElementById('hero-description').textContent = c.hero_description;
+      
+      const foundersTitle = document.getElementById('founders-title');
+      const titleWords = c.founders_title.split(' ');
+      if (titleWords.length > 1) {
+        const mid = Math.ceil(titleWords.length / 2);
+        foundersTitle.innerHTML = `<span class="text-white">${titleWords.slice(0, mid).join(' ')}</span><span class="text-gradient"> ${titleWords.slice(mid).join(' ')}</span>`;
+      } else {
+        foundersTitle.innerHTML = `<span class="text-gradient">${c.founders_title}</span>`;
+      }
+      
+      document.getElementById('founder1-name').textContent = c.founder1_name;
+      document.getElementById('founder1-role').textContent = c.founder1_role;
+      document.getElementById('founder2-name').textContent = c.founder2_name;
+      document.getElementById('founder2-role').textContent = c.founder2_role;
+      document.getElementById('founder3-name').textContent = c.founder3_name;
+      document.getElementById('founder3-role').textContent = c.founder3_role;
+      document.getElementById('founder4-name').textContent = c.founder4_name;
+      document.getElementById('founder4-role').textContent = c.founder4_role;
+      document.getElementById('founder5-name').textContent = c.founder5_name;
+      document.getElementById('founder5-role').textContent = c.founder5_role;
+      document.getElementById('cta-button').textContent = c.cta_text;
+      
+      // Apply colors
+      document.getElementById('app-wrapper').style.backgroundColor = c.background_color;
+      
+      const glassCards = document.querySelectorAll('.glass-card');
+      glassCards.forEach(card => {
+        card.style.backgroundColor = c.surface_color + 'cc';
+      });
+      
+      document.body.style.color = c.text_color;
+      
+      const primaryButtons = document.querySelectorAll('.bg-blue-600');
+      primaryButtons.forEach(btn => {
+        btn.style.backgroundColor = c.primary_action_color;
+      });
+      
+      // Apply fonts
+      const customFont = c.font_family;
+      const baseFontStack = 'sans-serif';
+      
+      document.querySelectorAll('.font-orbitron').forEach(el => {
+        el.style.fontFamily = `${customFont}, ${baseFontStack}`;
+      });
+      
+      // Apply font sizes
+      const baseSize = c.font_size;
+      document.querySelectorAll('h1').forEach(el => {
+        el.style.fontSize = `${baseSize * 3}px`;
+      });
+      document.querySelectorAll('h2').forEach(el => {
+        el.style.fontSize = `${baseSize * 2}px`;
+      });
+      document.querySelectorAll('h3').forEach(el => {
+        el.style.fontSize = `${baseSize * 1.25}px`;
+      });
+      document.querySelectorAll('p').forEach(el => {
+        el.style.fontSize = `${baseSize}px`;
+      });
+    }
+    
+    function mapToCapabilities(config) {
+      const c = { ...defaultConfig, ...config };
+      return {
+        recolorables: [
+          {
+            get: () => c.background_color,
+            set: (value) => { c.background_color = value; window.elementSdk.setConfig({ background_color: value }); }
+          },
+          {
+            get: () => c.surface_color,
+            set: (value) => { c.surface_color = value; window.elementSdk.setConfig({ surface_color: value }); }
+          },
+          {
+            get: () => c.text_color,
+            set: (value) => { c.text_color = value; window.elementSdk.setConfig({ text_color: value }); }
+          },
+          {
+            get: () => c.primary_action_color,
+            set: (value) => { c.primary_action_color = value; window.elementSdk.setConfig({ primary_action_color: value }); }
+          },
+          {
+            get: () => c.secondary_action_color,
+            set: (value) => { c.secondary_action_color = value; window.elementSdk.setConfig({ secondary_action_color: value }); }
+          }
+        ],
+        borderables: [],
+        fontEditable: {
+          get: () => c.font_family,
+          set: (value) => { c.font_family = value; window.elementSdk.setConfig({ font_family: value }); }
+        },
+        fontSizeable: {
+          get: () => c.font_size,
+          set: (value) => { c.font_size = value; window.elementSdk.setConfig({ font_size: value }); }
+        }
+      };
+    }
+    
+    function mapToEditPanelValues(config) {
+      const c = { ...defaultConfig, ...config };
+      return new Map([
+        ["studio_name", c.studio_name],
+        ["hero_tagline", c.hero_tagline],
+        ["hero_description", c.hero_description],
+        ["founders_title", c.founders_title],
+        ["founder1_name", c.founder1_name],
+        ["founder1_role", c.founder1_role],
+        ["founder2_name", c.founder2_name],
+        ["founder2_role", c.founder2_role],
+        ["founder3_name", c.founder3_name],
+        ["founder3_role", c.founder3_role],
+        ["founder4_name", c.founder4_name],
+        ["founder4_role", c.founder4_role],
+        ["founder5_name", c.founder5_name],
+        ["founder5_role", c.founder5_role],
+        ["cta_text", c.cta_text]
+      ]);
+    }
+    
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange,
+        mapToCapabilities,
+        mapToEditPanelValues
+      });
+    }
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9d688a6693bed017',t:'MTc3MjUzOTg1NC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
